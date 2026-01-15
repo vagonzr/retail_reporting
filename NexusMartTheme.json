@@ -1,0 +1,146 @@
+{
+  "name": "NexusMart Executive",
+  "background": "#F7F8FA",
+  "foreground": "#1F2937",
+  "tableAccent": "#1F4FD8",
+
+  "dataColors": [
+    "#1F4FD8",
+    "#6B7280",
+    "#16A34A",
+    "#DC2626",
+    "#9333EA",
+    "#0EA5E9",
+    "#F59E0B"
+  ],
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontWeight": "600",
+            "color": "#111827"
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "color": "#374151"
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "blur": 6,
+            "angle": 45,
+            "color": "#000000",
+            "transparency": 90
+          }
+        ]
+      }
+    },
+
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "fontSize": 22,
+            "fontWeight": "600",
+            "color": "#111827"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "fontSize": 11,
+            "color": "#6B7280"
+          }
+        ]
+      }
+    },
+
+    "lineChart": {
+      "*": {
+        "dataLabels": [
+          {
+            "show": false
+          }
+        ],
+        "legend": [
+          {
+            "position": "Top",
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+
+    "barChart": {
+      "*": {
+        "dataLabels": [
+          {
+            "show": true,
+            "fontSize": 9,
+            "color": "#111827"
+          }
+        ]
+      }
+    },
+
+    "table": {
+      "*": {
+        "grid": [
+          {
+            "rowPadding": 6,
+            "verticalGrid": false,
+            "horizontalGrid": true,
+            "gridColor": "#E5E7EB"
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontSize": 11,
+            "fontWeight": "600",
+            "color": "#111827",
+            "background": "#F3F4F6"
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 10,
+            "color": "#374151"
+          }
+        ]
+      }
+    },
+
+    "map": {
+      "*": {
+        "legend": [
+          {
+            "position": "Right",
+            "fontSize": 10
+          }
+        ]
+      }
+    }
+  }
+}
