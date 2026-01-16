@@ -1,7 +1,9 @@
 -- ============================================
--- Data Load Script
+-- Data Load Script Local environment only
 -- Project: Retail Reporting
 -- Description: Bulk load CSV files into MySQL
+
+-- CSVs must be placed in MySQL secure_file_priv directory
 -- ============================================
 
 -- Disable foreign key checks to avoid constraint issues during load
@@ -14,7 +16,7 @@ TRUNCATE TABLE products;
 TRUNCATE TABLE customers;
 
 -- Load Customers data
-LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/Customers_Synthetic.csv'
+LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/Customers_extended.csv'
 INTO TABLE customers
 FIELDS TERMINATED BY ','
 ENCLOSED BY '"'
@@ -86,7 +88,7 @@ SET
     open_date = STR_TO_DATE(TRIM(@open_date), '%m/%d/%Y');
 
 -- Load Sales data
-LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/Sales_Synthetic.csv'
+LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/Sales_synthetic.csv'
 INTO TABLE sales
 FIELDS TERMINATED BY ','
 ENCLOSED BY '"'
