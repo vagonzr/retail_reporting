@@ -60,22 +60,30 @@
     },
 
     "card": {
-      "*": {
-        "labels": [
-          {
-            "fontSize": 22,
-            "fontWeight": "600",
+  "*": {
+    "labels": [
+      {
+        "fontSize": 22,
+        "fontWeight": "600",
+        "color": {
+          "solid": {
             "color": "#111827"
           }
-        ],
-        "categoryLabels": [
-          {
-            "fontSize": 11,
+        }
+      }
+    ],
+    "categoryLabels": [
+      {
+        "fontSize": 11,
+        "color": {
+          "solid": {
             "color": "#6B7280"
           }
-        ]
+        }
       }
-    },
+    ]
+  }
+},
 
     "lineChart": {
       "*": {
